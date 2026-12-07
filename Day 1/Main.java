@@ -16,6 +16,7 @@ public class Main{
         IdCounter Counter = new IdCounter(numbers);
 
         Counter.LinearSearch();
-        Counter.sortMap();
+        Counter.TopThree();
+        Counter.BottomThree();
     }
 }

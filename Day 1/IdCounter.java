@@ -36,7 +36,7 @@ public class IdCounter {
 
 
 
-    public void sortMap(){
+    public void TopThree(){
         
         Map<Integer, Integer> TippityTop = new HashMap<>();
         
@@ -54,5 +54,23 @@ public class IdCounter {
             System.out.println(entry.getKey() + ": " + entry.getValue());
         }
         
+    }
+
+    public void BottomThree(){
+        Map<Integer, Integer> BippityBottom = new HashMap<>();
+        
+        for(int i = 0; i < 3; i++){
+            Optional<Map.Entry<Integer, Integer>> LowestCount = _idCount.entrySet().stream().min(Map.Entry.comparingByValue());
+        
+            if(LowestCount.isPresent()){
+                BippityBottom.put(LowestCount.get().getKey(), LowestCount.get().getValue());
+            }   
+            
+            _idCount.remove(LowestCount.get().getKey());
+        }
+
+        for (Map.Entry<Integer, Integer> entry : BippityBottom.entrySet()) {
+            System.out.println(entry.getKey() + ": " + entry.getValue());
+        }
     }
 }
