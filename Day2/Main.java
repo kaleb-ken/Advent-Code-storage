@@ -17,6 +17,8 @@ public class Main {
 
         MoveCounter distance = new MoveCounter(instructions);
 
+        distance.RearrangeForMax();
+
         System.out.println(distance.runInstruction());
        
     }
