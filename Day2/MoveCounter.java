@@ -1,10 +1,9 @@
+// -- Imports --
 package Day2;
 import java.util.ArrayList;
 import java.util.Comparator;
-// -- Imports --
 import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Map;
 
 public class MoveCounter {
     // -- Private vars --
